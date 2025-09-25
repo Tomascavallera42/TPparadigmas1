@@ -1,0 +1,20 @@
+Parte A:
+
+JavaScript (paradigma estructurado) según Kuhn:
+
+1 Generalización simbólica: reglas de sintaxis y estructuras de control (`if`, `for`, `while`, funciones, variables, operadores).
+2 Creencias de los profesionales: lenguaje flexible, fácil de aprender, soporta front-end y back-end, funciones de primera clase.
+3 Valores: productividad, compatibilidad multiplataforma, rapidez en desarrollo web, disponibilidad de librerías.
+4 Ejemplares: funciones, bucles, condicionales, manipulación del DOM, modularidad básica con funciones y objetos simples.
+
+Parte B:
+
+Elección de JavaScript según criterios:
+
+1 Sintaxis y semántica: bien definidas, documentación oficial en MDN.
+2 Comprobabilidad: se puede testear con Jest, Mocha, ESLint, Cypress.
+3 Confiabilidad: estable en navegadores y Node.js, manejo de errores con `try/catch`.
+4 Ortogonalidad: limitada, algunas inconsistencias como coerción de tipos y diferencias entre `==` y `===`.
+5 Consistencia y uniformidad: sintaxis consistente, con algunas excepciones históricas (`var`, `let`, `const`).
+6 Extensibilidad y subconjuntos: extensible con librerías y frameworks; se pueden usar módulos o subconjuntos.
+7 Transportabilidad: muy alta; corre en cualquier navegador moderno y Node.js sin cambios.
